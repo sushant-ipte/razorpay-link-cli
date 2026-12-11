@@ -1,0 +1,38 @@
+{
+  "name": "razorpay-link-cli",
+  "version": "0.1.0",
+  "description": "Small CLI to create Razorpay payment links (with optional fee gross-up) and list captured payments.",
+  "license": "MIT",
+  "author": "Sushant Ipte <sushantipte48@gmail.com>",
+  "type": "module",
+  "bin": {
+    "rzp": "bin/rzp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "lint": "eslint .",
+    "build": "node scripts/build-check.js",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "razorpay",
+    "payment-links",
+    "payments",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "eslint": "^9.17.0 || ^10.0.0",
+    "typescript": "^5.7.0"
+  }
+}
